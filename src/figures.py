@@ -1,5 +1,3 @@
-"""Draw the paper's two figures from newly computed rows."""
-
 import matplotlib as mpl
 import numpy as np
 

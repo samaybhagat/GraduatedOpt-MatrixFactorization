@@ -1,5 +1,3 @@
-"""Reproduce the numerical results in the paper without reading saved results."""
-
 import argparse
 import csv
 from pathlib import Path

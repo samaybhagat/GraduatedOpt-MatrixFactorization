@@ -1,5 +1,3 @@
-"""Section 5.3. Compare a targeted change with one draw of Gaussian noise."""
-
 import numpy as np
 
 from src.recovery import M1, checkpoints, counts
@@ -10,7 +8,6 @@ FLOOR = 1e-4
 
 
 def run():
-    # Draw once per seed, then reuse the same pair of noise matrices at both N.
     noise = NOISE_SD * np.stack([
         np.random.default_rng(seed).standard_normal((2, 2, 2)) for seed in SEEDS
     ])
@@ -32,7 +29,6 @@ def run():
             trials.append(dict(N=n, seed=seed, S=s, total=n + s))
 
         if n == 200:
-            # Controlled intervention, separate from the random trials.
             C, D = A.copy(), B.copy()
             C[1, 1] = D[1, 1] = FLOOR
             changed_T, changed_S = counts(C[None], D[None], M1)

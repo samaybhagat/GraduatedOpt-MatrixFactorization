@@ -1,5 +1,3 @@
-"""Section 5.4. Allow the larger component to learn during the first stage."""
-
 import numpy as np
 
 from src.recovery import M1, checkpoints, counts

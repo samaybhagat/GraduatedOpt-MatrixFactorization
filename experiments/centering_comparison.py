@@ -1,5 +1,3 @@
-"""Table 1 and Figure 2. Change only the larger target singular value."""
-
 import numpy as np
 
 from src.centering import factor_distance, optimal_values
@@ -21,7 +19,7 @@ def run():
             distance=distance, cutoff=cutoff, passes=distance <= cutoff,
         ))
 
-        # Each saved iterate starts its own run at the lower penalty.
+
         ns, a, b = zip(*checkpoints(M, 200))
         T, S = counts(np.stack(a), np.stack(b), M)
         for n in ns:
