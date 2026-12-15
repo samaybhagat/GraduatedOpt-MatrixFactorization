@@ -9,10 +9,6 @@ This project investigates whether graduated optimization reduces the work needed
 - For balanced, aligned factors under the conditions of Theorem 1, the time to recover a suppressed component from a positive entry grows linearly with the number of first-stage steps.
 - After 200 preliminary steps, adding Gaussian noise reduced the mean total from 419 to 273 steps. Direct training took 30 steps.
 
-![The smaller product entry reaches 0.324 after 33 second-stage steps with direct training and 127 after 100 preliminary steps. From an exact first-stage solution it stays at zero.](figures/recovery_paths.png)
-
-*Figure 1 tracks recovery of one component. The total training costs above count both stages until the full objective reaches the loss tolerance.*
-
 ## Installation and usage
 
 Use Python 3.12 with NumPy and Matplotlib. From the repository root, install the dependencies and run all experiments.
