@@ -2,8 +2,6 @@
 
 This project investigates whether graduated optimization reduces the work needed to solve an unconstrained $2\times 2$ matrix factorization problem. We ask whether centering, a bound on the distance between minimizers at successive smoothing levels, predicts when this approach helps.
 
-[Read the full research report](report.pdf)
-
 ## Key findings
 
 - Both targets required the same number of gradient steps at all 201 stopping points, even though only one satisfied the centering inequality.
