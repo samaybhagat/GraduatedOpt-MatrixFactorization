@@ -2,18 +2,12 @@
 
 This project investigates whether graduated optimization reduces the work needed to solve an unconstrained $2\times 2$ matrix factorization problem. We ask whether centering, a bound on the distance between minimizers at successive smoothing levels, predicts when this approach helps.
 
-[Read the full research report](report.pdf)
-
 ## Key findings
 
 - Both targets required the same number of gradient steps at all 201 stopping points, even though only one satisfied the centering inequality.
 - Solving the first problem more accurately can slow down the second stage. At an exact first-stage minimum, gradient descent can leave a newly active component at zero indefinitely.
 - For balanced, aligned factors under the conditions of Theorem 1, the time to recover a suppressed component from a positive entry grows linearly with the number of first-stage steps.
 - After 200 preliminary steps, adding Gaussian noise reduced the mean total from 419 to 273 steps. Direct training took 30 steps.
-
-![The smaller product entry reaches 0.324 after 33 second-stage steps with direct training and 127 after 100 preliminary steps. From an exact first-stage solution it stays at zero.](figures/recovery_paths.png)
-
-*Figure 1 tracks recovery of one component. The total training costs above count both stages until the full objective reaches the loss tolerance.*
 
 ## Installation and usage
 
